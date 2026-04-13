@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roll Over — Fresh Rolls & Kebabs, Bengaluru</title>
+  <meta name="description" content="Fresh rolls, kebabs, and sides in Bengaluru. Browse the menu, read reviews, and order on Swiggy or Zomato or find us in person.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="menu.css">
+  <link rel="stylesheet" href="about.css">
+  <link rel="stylesheet" href="reviews.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+  <nav id="main-nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">Roll Over <span>Bengaluru</span></a>
+      <ul class="nav-links">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Find Us</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="nav-order-wrap">
+          <button class="nav-order" onclick="toggleOrderMenu()">
+            Order Now ▾
+          </button>
+          <div class="nav-order-dropdown" id="order-dropdown">
+            <a href="https://www.swiggy.com" target="_blank" rel="noopener noreferrer">
+              🛵 Order on Swiggy
+            </a>
+            <a href="https://www.zomato.com" target="_blank" rel="noopener noreferrer">
+              🍽️ Order on Zomato
+            </a>
+          </div>
+        </div>
+        <div id="hamburger" class="hamburger" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <div id="mobile-menu" class="mobile-menu">
+    <a href="#menu" onclick="toggleMenu()">Menu</a>
+    <a href="#about" onclick="toggleMenu()">About</a>
+    <a href="#reviews" onclick="toggleMenu()">Reviews</a>
+    <a href="#contact" onclick="toggleMenu()">Find Us</a>
+    <a href="https://www.swiggy.com" target="_blank" rel="noopener noreferrer" onclick="toggleMenu()" style="color: var(--accent)">Order Now ↗</a>
+  </div>
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-eyebrow">Est. in Bengaluru · 4.5★ on Google</div>
+        <h1>Rolled fresh,<br/><em>every time.</em></h1>
+        <p class="hero-sub">Bengaluru's favourite street food spot. Fresh rolls and kebabs, packed with ingredients, priced under ₹200. Order online or pull up a chair outside.</p>
+        <div class="hero-ctas">
+          <div class="hero-ctas-primary">
+            <a href="#menu" class="btn btn-primary">View Menu →</a>
+            <a href="#contact" class="btn btn-outline" style="border-color: rgba(232,160,32,0.3); color: var(--accent);">🪑 Visit Us</a>
+          </div>
+          <div class="hero-ctas-secondary">
+            <a href="https://www.swiggy.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Order on Swiggy</a>
+            <a href="https://www.zomato.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Order on Zomato</a>
+          </div>
+        </div>
+        <div class="hero-dine-in"><span>🔥</span> Best eaten fresh — pull up a chair and eat on the spot.</div>
+        <div class="hero-stats">
+          <div>
+            <div class="stat-num">4.5★</div>
+            <div class="stat-label">Google Rating</div>
+          </div>
+          <div>
+            <div class="stat-num">207+</div>
+            <div class="stat-label">Happy Reviews</div>
+          </div>
+          <div>
+            <div class="stat-num">₹200</div>
+            <div class="stat-label">Max per person</div>
+          </div>
+          <div>
+            <div class="stat-num">⚡</div>
+            <div class="stat-label">Superfast service</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-plate">
+        <div class="hero-plate-inner">🌯</div>
+        <div class="hero-plate-label">Signature Roll</div>
+        <div class="float-tag t1">🥙 Rolls</div>
+        <div class="float-tag t2">★ Best Seller</div>
+        <div class="float-tag t3">🍢 Kebabs</div>
+        <div class="float-tag t4">🍟 Sides</div>
+      </div>
+    </div>
+  </section>
+  <!-- menu -->
+  <!-- about -->
+  <!-- reviews -->
+  <!-- contact -->
+  <!-- footer -->
+  <script src="nav.js"></script>
+  <script src="menu.js"></script>
+  <script src="reveal.js"></script>
+</body>
+</html>
